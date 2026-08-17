@@ -23,7 +23,7 @@ const Rodape = () => {
                 </ul>
             </section>
             <section>
-                <img src="/imagens/logo.png" />
+                <img src="/imagens/logo.png" alt="Logo da Organo" />
             </section>
             <section>
                 <p>Desenvolvido por Alura / Cauê Rocha</p>
