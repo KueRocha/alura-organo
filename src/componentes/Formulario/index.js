@@ -61,7 +61,7 @@ const Formulario = (props) => {
                     aoAlterado={(valor) => setTime(valor)}
                 />
                 <Botao>
-                    Criar Botão
+                    Criar Card
                 </Botao>
 
             </form>
