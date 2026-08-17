@@ -7,17 +7,17 @@ const Rodape = () => {
                 <ul>
                     <li>
                         <a href="https://facebook.com">
-                            <img src="/imagens/fb.png" alt="" />
+                            <img src="/imagens/fb.png" alt="Logo do Facebook" />
                         </a>
                     </li>
                     <li>
                         <a href="https://twitter.com">
-                            <img src="/imagens/tw.png" />
+                            <img src="/imagens/tw.png" alt="Logo do Twitter" />
                         </a>
                     </li>
                     <li>
                         <a href="https://instagram.com">
-                            <img src="/imagens/ig.png" />
+                            <img src="/imagens/ig.png" alt="Logo do Instagram"/>
                         </a>
                     </li>
                 </ul>

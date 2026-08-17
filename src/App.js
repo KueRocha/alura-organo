@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import Banner from './componentes/Banner/Banner';
-import CampoTexto from './componentes/CampoTexto';
 import Time from './componentes/Time';
 import Formulario from './componentes/Formulario';
 import Rodape from './componentes/Rodape';
@@ -59,7 +58,7 @@ function App() {
         nome={time.nome}
         corPrimaria={time.corPrimaria}
         corSecundaria={time.corSecundaria}
-        colaboradores={colaboradores.filter(colaborador => colaborador.time == time.nome)}/>
+        colaboradores={colaboradores.filter(colaborador => colaborador.time === time.nome)}/>
       )}
       <Rodape />
     </div>
